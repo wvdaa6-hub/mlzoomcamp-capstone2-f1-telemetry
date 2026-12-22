@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Per-race download results (combined into data/laps.npz)
+data/raw/

@@ -100,6 +100,7 @@ Key findings:
 ├── models/
 │   ├── model.onnx            # final 1D-CNN (ONNX)
 │   └── preprocessing.npz     # circuit profiles, channel scaling, team names
+├── telemetry.py              # preprocessing shared by train.py and predict.py (numpy only)
 ├── train.py                  # trains the final CNN and exports it to ONNX
 ├── predict.py                # FastAPI service
 ├── predict_test.py           # sends a test lap to the service

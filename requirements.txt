@@ -1,24 +1,22 @@
 # PyTorch CPU wheels (smaller than the default GPU version)
 --extra-index-url https://download.pytorch.org/whl/cpu
-
 # Data
-fastf1
-pandas
-numpy
-
+pandas==3.1.2
+numpy==2.4.6
 # Modelling
-scikit-learn
-xgboost
-torch
-
+scikit-learn==1.9.1
+xgboost==3.2.0
+torch==2.16.0
+# ONNX export
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.32.0
 # Visualisation (EDA)
-matplotlib
-seaborn
-
+matplotlib==3.11.2
+seaborn==0.13.2
 # Web service
-fastapi
-uvicorn
-requests
-
+fastapi==0.168.4
+uvicorn==0.58.0
+requests==2.34.2
 # Notebooks
-ipykernel
+ipykernel==7.4.0

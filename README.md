@@ -157,7 +157,14 @@ python predict_test.py
 ```
 
 **Input:** the circuit name and the lap telemetry (100 values per channel). **Output:** the predicted
-team and the probability per team.
+team and the probability per team. `predict_test.py` sends a real lap from the dataset (`--lap` picks another one).
+
+![API docs](images/docs.png)
+
+![predict_test.py output](images/predict_test.png)
+
+In this example a Williams lap is recognised correctly; the other two teams in the top 3 (Aston Martin,
+Mercedes) use the same Mercedes engine.
 
 ### 5. Docker
 
@@ -169,13 +176,15 @@ python predict_test.py
 
 ### 6. Cloud deployment
 
-The service runs on Render: _URL_
+The service runs on Render: https://mlzoomcamp-capstone2-f1-telemetry.onrender.com
 
 Note: the free tier sleeps after inactivity, so the first request can take up to a minute.
 
 ```bash
-python predict_test.py --url _URL_
+python predict_test.py --url https://mlzoomcamp-capstone2-f1-telemetry.onrender.com
 ```
+
+![Test against the cloud service](images/cloud.png)
 
 ## Limitations
 
